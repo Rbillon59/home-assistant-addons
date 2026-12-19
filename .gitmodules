@@ -10,3 +10,6 @@
 [submodule "hass-jellyfin"]
 	path = hass-jellyfin
 	url = https://github.com/Rbillon59/hass-jellyfin
+[submodule "hass-litellm"]
+	path = hass-litellm
+	url = https://github.com/Rbillon59/hass-litellm
