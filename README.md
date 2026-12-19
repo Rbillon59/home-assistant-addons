@@ -22,6 +22,10 @@ Deploy a n8n instance directly into home-assistant
 Deploy a Jellyfin media server directly into home-assistant.
 > It's a very very basic implementation, little to no customization. Should still work out of box
 
+### hass-litellm
+
+Deploy a LiteLLM proxy directly into home-assistant: one OpenAI-compatible endpoint routing requests to multiple LLM providers (OpenAI, Anthropic, Mistral, Gemini, OpenRouter, Ollama...), with load balancing and fallbacks. Pairs with Home Assistant's built-in LiteLLM integration.
+
 ## Issues
 
 Please open issues into child repositories, not on this one. Thanks !
